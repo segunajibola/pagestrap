@@ -1,14 +1,9 @@
 import "./App.css";
-import {
-  Navbar,
-  About,
-  Hero,
-  Services,
-  Portfolio,
-  Testimonial,
-  Footer,
-} from "./section";
+import { Navbar, About, Hero, Services, Process, Portfolio, WhyUs, Footer } from "./section";
+import CTASection from "@/components/CTA";
 
+// The Testimonial section is left out until real, approved client feedback
+// replaces the placeholder entries in ./section/Testimonial.jsx.
 function App() {
   return (
     <>
@@ -16,8 +11,10 @@ function App() {
       <Hero />
       <About />
       <Services />
+      <Process />
       <Portfolio />
-      <Testimonial />
+      <WhyUs />
+      <CTASection />
       <Footer />
     </>
   );

@@ -1,47 +1,62 @@
 import {
   FaLaptopCode,
   FaPaintBrush,
+  FaCogs,
+  FaBullseye,
   FaSearch,
-  FaMobileAlt,
-  FaServer,
   FaShoppingCart,
+  FaServer,
 } from "react-icons/fa";
 
 export const services = [
   {
     icon: <FaLaptopCode size={40} />,
     title: "Web Development",
+    tagline: "Your business deserves more than just an online presence.",
     description:
-      "We develop powerful, responsive, and high-performance websites built to support your business goals. Every website is crafted with clean, scalable code, fast loading speed, and strong security. Whether you need a corporate site, landing page, portfolio, blog, or a fully custom platform, we deliver solutions that help you attract customers, convert leads, and grow your brand online.",
+      "We design and develop modern, responsive and high-performance websites that communicate your brand, showcase your services and help you reach more customers. From corporate websites and landing pages to custom web applications and e-commerce platforms, we build digital experiences around your business objectives.",
   },
   {
     icon: <FaPaintBrush size={40} />,
     title: "UI/UX Design",
+    tagline: "Make every digital interaction count.",
     description:
-      "We design beautiful, intuitive, and user-centered interfaces that elevate your brand and improve engagement. Our UI/UX process focuses on understanding your users, simplifying interactions, and delivering a seamless experience across all touchpoints. From wireframes to polished visual design, we create experiences that look outstanding and convert visitors into loyal customers.",
+      "We create intuitive, attractive and user-focused interfaces that make it easier for customers to interact with your business. From initial wireframes to polished designs, we focus on usability, accessibility and experiences that make sense for your users.",
+  },
+  {
+    icon: <FaCogs size={40} />,
+    title: "Business Automation",
+    tagline:
+      "Spend less time on repetitive tasks. More time growing your business.",
+    description:
+      "We help businesses simplify everyday operations through practical automation solutions. From automated notifications and customer follow-ups to workflow management and data processing, we identify repetitive processes and build systems that make work easier.",
+  },
+  {
+    icon: <FaBullseye size={40} />,
+    title: "Customer Acquisition Systems",
+    tagline: "Turn more opportunities into customers.",
+    description:
+      "We help businesses create better digital pathways for attracting and managing potential customers. Through landing pages, enquiry forms, lead management systems and digital integrations, we make it easier to capture enquiries, organise prospects and follow up with potential customers.",
   },
   {
     icon: <FaSearch size={40} />,
-    title: "SEO Optimization",
+    title: "SEO & Digital Visibility",
+    tagline: "Help the right people discover your business.",
     description:
-      "We help your business get discovered online through strategic SEO practices that improve your rankings and visibility. Our SEO approach includes technical optimization, keyword research, content strategy, page speed improvements, and on-page optimization. The result is long-term organic traffic, better search performance, and increased conversions from people actively searching for what you offer.",
-  },
-  {
-    icon: <FaMobileAlt size={40} />,
-    title: "Mobile Responsiveness",
-    description:
-      "Your website will look stunning and function flawlessly on any device. With mobile usage at an all-time high, we design layouts that adapt smoothly to different screen sizes and orientations. From navigation to imagery to readability, every aspect is optimized to ensure a consistent, enjoyable, and high-quality experience on mobile phones, tablets, and desktops.",
-  },
-  {
-    icon: <FaServer size={40} />,
-    title: "Web Hosting & Maintenance",
-    description:
-      "We take the stress out of managing your website by providing secure hosting, regular updates, backups, monitoring, and ongoing technical support. Our maintenance service ensures your website stays up-to-date, fast, protected from vulnerabilities, and running smoothly at all times. You can focus on your business while we handle the technical side silently in the background.",
+      "We implement search engine optimisation strategies that improve your website's technical performance, search visibility and ability to attract relevant organic traffic. Our approach includes technical SEO, keyword research, on-page optimisation and performance improvements.",
   },
   {
     icon: <FaShoppingCart size={40} />,
     title: "E-Commerce Solutions",
+    tagline: "Take your business beyond physical boundaries.",
     description:
-      "We build custom e-commerce stores that are visually appealing, easy to manage, and optimized to convert visitors into buyers. From product pages and secure payment integrations to inventory management and user-friendly checkout flows, we create seamless online shopping experiences. Our goal is to help your store generate sales consistently and deliver a smooth buying journey your customers will trust.",
+      "We build user-friendly online stores that make it easier for customers to discover products, make purchases and interact with your brand. From product catalogues and payment integrations to inventory management and checkout experiences, we create e-commerce solutions designed around your business.",
+  },
+  {
+    icon: <FaServer size={40} />,
+    title: "Web Hosting & Maintenance",
+    tagline: "Your digital presence deserves continuous attention.",
+    description:
+      "We provide ongoing technical support, hosting assistance, website updates, backups and performance monitoring to keep your digital platforms running smoothly. You focus on running your business. We help take care of the technology.",
   },
 ];

@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
+  { label: "Home", href: "#home" },
   { label: "Services", href: "#services" },
   { label: "Portfolio", href: "#portfolio" },
   { label: "About", href: "#about" },
@@ -34,7 +35,7 @@ const Navbar = () => {
         {/* CTA Button */}
         <a href="#contact" className="hidden md:block">
           <Button className="bg-myColor text-white hover:bg-black hover:text-gray-200">
-            Get a Quote
+            Let&apos;s Talk
           </Button>
         </a>
 
@@ -58,7 +59,7 @@ const Navbar = () => {
           ))}
           <a href="#contact" onClick={handleNavClick}>
             <Button className="bg-myColor text-white hover:bg-black hover:text-gray-200">
-              Get a Quote
+              Let&apos;s Talk
             </Button>
           </a>
         </div>
